@@ -1,0 +1,6 @@
+/* Comet Kart Carnival page shell: one full-window canvas, no network fonts or images. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10142e; height: 100%; overflow: hidden; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(circle at 50% 30%, #2a3266, #0b0e24 75%); }
+#game-canvas { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); display: block; background: #79c7e3; box-shadow: 0 18px 60px rgba(0,0,0,.55); cursor: pointer; }
+#fallback { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
